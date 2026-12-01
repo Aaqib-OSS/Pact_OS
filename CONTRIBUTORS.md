@@ -28,7 +28,7 @@ The badge and avatar gallery below fetch live data automatically from GitHub whe
 
 ---
 
-## 🌟 Community Contributors (61 Total)
+## 🌟 Community Contributors (67 Total)
 
 As community pull requests are accepted and merged into PACT, contributors are permanently honored here in our Hall of Fame:
 
@@ -58,10 +58,16 @@ As community pull requests are accepted and merged into PACT, contributors are p
 - **Sahil Thakur** ([@sahilthakurr24](https://github.com/sahilthakurr24)) ([#602](https://github.com/TheVicky1/Pact_OS/pull/602)) — *Implemented verification PIN generator with Luhn check digit algorithm in `src/lib/accountability/pin-verifier.ts`*
 - **Gaurav Patil** ([@GauravPatil2515](https://github.com/GauravPatil2515)) ([#590](https://github.com/TheVicky1/Pact_OS/pull/590)) — *Implemented color hex alpha transparency utility in `src/lib/ui/hex-opacity.ts`*
 - **Ayaan Qazi** ([@ayaan-qazi](https://github.com/ayaan-qazi)) ([#576](https://github.com/TheVicky1/Pact_OS/pull/576)) — *Implemented deterministic category tag color palette generator in `src/lib/focus/tag-palette.ts`*
-- **Naman Goyal** ([@namangoyal176-10](https://github.com/namangoyal176-10)) ([#575](https://github.com/TheVicky1/Pact_OS/pull/575)) — *Implemented daily ritual progress and step completion calculator in `src/lib/rituals/progress-calculator.ts`*
+- **Jay** ([@jay23606](https://github.com/jay23606)) ([#781](https://github.com/TheVicky1/Pact_OS/pull/781), [#785](https://github.com/TheVicky1/Pact_OS/pull/785), [#814](https://github.com/TheVicky1/Pact_OS/pull/814), [#816](https://github.com/TheVicky1/Pact_OS/pull/816)) — *Implemented safe Content-Disposition header builder, compact stopwatch time formatter, progressive commitment bond slashing curves, and Eisenhower quadrant classifier*
+- **Karthik Varma Ganaraju** ([@KarthikVarma19](https://github.com/KarthikVarma19)) ([#795](https://github.com/TheVicky1/Pact_OS/pull/795)) — *Implemented post-exercise Heart Rate Recovery (HRR) vagal reactivation index and clinical readiness scorer*
+- **Kavya Shah** ([@shahkavya23](https://github.com/shahkavya23)) ([#817](https://github.com/TheVicky1/Pact_OS/pull/817)) — *Implemented Hick-Hyman Law decision latency and choice overload clutter scorer*
+- **Kaustubh Barve** ([@KaustubhBarve](https://github.com/KaustubhBarve)) ([#791](https://github.com/TheVicky1/Pact_OS/pull/791)) — *Implemented debt snowball vs. avalanche payoff simulator in finance module*
+- **@zb1225** ([@zb1225](https://github.com/zb1225)) ([#786](https://github.com/TheVicky1/Pact_OS/pull/786)) — *Implemented tiered badge milestone progression tracker in gamification module*
+- **@buriburiZAEMON-py** ([@buriburiZAEMON-py](https://github.com/buriburiZAEMON-py)) — *Community contributor to PACT OS*
+- **Naman Goyal** ([@namangoyal176-10](https://github.com/namangoyal176-10)) ([#575](https://github.com/TheVicky1/Pact_OS/pull/575), [#818](https://github.com/TheVicky1/Pact_OS/pull/818)) — *Implemented daily ritual progress calculator and pure array chunker & batch paginator*
 - **@aipd506** ([@aipd506](https://github.com/aipd506)) ([#562](https://github.com/TheVicky1/Pact_OS/pull/562)) — *Added pure utilities for slugify, password entropy, cycle tracking, streak freeze, and mobile haptics*
 - **Furox Art** ([@Furox-Art](https://github.com/Furox-Art)) ([#554](https://github.com/TheVicky1/Pact_OS/pull/554)) — *Added animated loading state to DataExportButton component*
-- **Aadarsh Soni** ([@AadarshSoni24](https://github.com/AadarshSoni24)) ([#443](https://github.com/TheVicky1/Pact_OS/pull/443)) — *Implemented auto-save indicator badge component in `src/components/settings/auto-save-indicator.tsx`*
+- **Aadarsh Soni** ([@AadarshSoni24](https://github.com/AadarshSoni24)) ([#443](https://github.com/TheVicky1/Pact_OS/pull/443), [#796](https://github.com/TheVicky1/Pact_OS/pull/796)) — *Implemented auto-save indicator badge component and HMAC-SHA256 signed verification token generator*
 - **@lb1192176991-lab** ([@lb1192176991-lab](https://github.com/lb1192176991-lab)) ([#437](https://github.com/TheVicky1/Pact_OS/pull/437)) — *Implemented local storage quota exceeded error detector in `src/lib/storage-quota.ts`*
 - **@progremister** ([@progremister](https://github.com/progremister)) ([#436](https://github.com/TheVicky1/Pact_OS/pull/436)) — *Implemented font scale selector and typography preferences in settings*
 - **Aniket** ([@aniKet0753](https://github.com/aniKet0753)) ([#419](https://github.com/TheVicky1/Pact_OS/pull/419)) — *Implemented notification alert tone picker in settings*
@@ -89,6 +95,7 @@ As community pull requests are accepted and merged into PACT, contributors are p
 - **Sergio Prica** ([@sergioprica](https://github.com/sergioprica)) ([#207](https://github.com/TheVicky1/Pact_OS/pull/207), [#229](https://github.com/TheVicky1/Pact_OS/pull/229)) — *Added 2028 leap-year boundary streak calculation test and Prettier code formatting guidelines box to beginner contribution guides*
 
 ### 📖 Documentation, Theming & Technical Writing
+- **Quinise** ([@quinise](https://github.com/quinise)) ([#769](https://github.com/TheVicky1/Pact_OS/pull/769)) — *Added Web Accessibility (WCAG 2.1 AA) component checklist in `docs/DESIGN_SYSTEM.md`*
 - **questelalex7-coder** ([@questelalex7-coder](https://github.com/questelalex7-coder)) ([#735](https://github.com/TheVicky1/Pact_OS/pull/735)) — *Authored offline PWA, Service Worker cache invalidation, and background sync recovery guide in `docs/TROUBLESHOOTING.md`*
 - **Logic769** ([@Logic769](https://github.com/Logic769)) ([#695](https://github.com/TheVicky1/Pact_OS/pull/695)) — *Authored comprehensive IndexedDB migration and schema upgrade recovery runbook in `docs/INDEXEDDB_MIGRATION_RUNBOOK.md`*
 - **Sunanda Pandit** ([@sunandapandit03](https://github.com/sunandapandit03)) ([#612](https://github.com/TheVicky1/Pact_OS/pull/612)) — *Authored comprehensive Windows contributing and PowerShell troubleshooting guide in `docs/CONTRIBUTING-WINDOWS.md`*
