@@ -61,7 +61,7 @@ All environment variables must be configured in Vercel Project Settings (Product
 
 ## 4. Sequential Database Migration Procedure
 
-Apply all 26 migrations in `supabase/migrations/` sequentially via Supabase CLI (`supabase db push`) or by executing each file in order in the Supabase SQL Editor:
+Apply all 27 migrations in `supabase/migrations/` sequentially via Supabase CLI (`supabase db push`) or by executing each file in order in the Supabase SQL Editor:
 
 ```bash
 # Using Supabase CLI:
@@ -253,7 +253,7 @@ If any production secret is compromised:
 | Component | Status | Classification |
 | :--- | :---: | :--- |
 | **Core OS & All 6 Phases** | Ready | `VERIFIED` |
-| **Offline Verification Matrix (56 Suites)** | Passed | `VERIFIED` |
+| **Offline Verification Matrix (145 Suites)** | Passed | `VERIFIED` |
 | **Next.js 16 Production Build** | Passed | `VERIFIED` |
 | **Security & Secret Scanner** | Clean | `VERIFIED` |
 | **Live Google OAuth Exchange** | Ready for keys | `NOT LIVE VERIFIED — REQUIRES PRODUCTION CREDENTIALS` |
