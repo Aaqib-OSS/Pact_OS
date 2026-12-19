@@ -28,7 +28,7 @@ The badge and avatar gallery below fetch live data automatically from GitHub whe
 
 ---
 
-## 🌟 Community Contributors (79 Total)
+## 🌟 Community Contributors (82 Listed · 89+ Contributors)
 
 As community pull requests are accepted and merged into PACT, contributors are permanently honored here in our Hall of Fame:
 
@@ -87,6 +87,8 @@ As community pull requests are accepted and merged into PACT, contributors are p
 - **@fiqryx** ([@fiqryx](https://github.com/fiqryx)) ([#900](https://github.com/TheVicky1/Pact_OS/pull/900)) — *Implemented RFC 4648 and Crockford Base32 encoder and decoder in `src/lib/data/base32.ts`*
 - **@etolip** ([@etolip](https://github.com/etolip)) ([#885](https://github.com/TheVicky1/Pact_OS/pull/885)) — *Implemented RFC 5545 RRULE parser and UTC expander in `src/lib/time/recurrence-rrule.ts`*
 - **@zaytrillinaudio** ([@zaytrillinaudio](https://github.com/zaytrillinaudio)) ([#886](https://github.com/TheVicky1/Pact_OS/pull/886)) — *Implemented EBU R128 / ITU-R BS.1770 loudness gain normalizer in `src/lib/audio/lufs-loudness.ts`*
+- **Flávio Martil** ([@flaviomartil](https://github.com/flaviomartil)) ([#917](https://github.com/TheVicky1/Pact_OS/pull/917), [#918](https://github.com/TheVicky1/Pact_OS/pull/918), [#919](https://github.com/TheVicky1/Pact_OS/pull/919)) — *Implemented deterministic token bucket rate limiter, Markdown frontmatter YAML parser & serializer, and Crockford Base32 ULID generator*
+- **Ayush Kumar** ([@kumarayush08740-rgb](https://github.com/kumarayush08740-rgb)) ([#933](https://github.com/TheVicky1/Pact_OS/pull/933)) — *Implemented streak freeze token accrual and redemption bank in `src/lib/discipline/streaks-freeze-bank.ts`*
 - **@lb1192176991-lab** ([@lb1192176991-lab](https://github.com/lb1192176991-lab)) ([#895](https://github.com/TheVicky1/Pact_OS/pull/895)) — *Implemented pure Okapi BM25 relevance ranker in `src/lib/search/bm25-ranker.ts`*
 
 ### ♿ Accessibility (a11y) & UI Ergonomics
@@ -95,7 +97,7 @@ As community pull requests are accepted and merged into PACT, contributors are p
 - **Abirami Prabhakar** ([@abirami-prabhakar](https://github.com/abirami-prabhakar)) ([#123](https://github.com/TheVicky1/Pact_OS/pull/123), [#125](https://github.com/TheVicky1/Pact_OS/pull/125), [#129](https://github.com/TheVicky1/Pact_OS/pull/129)) — *Standardized hover elevation & gold border on streak summary card, corrected zero-state pluralization in daily cadence widget, and added duplicate tag deduplication tests*
 - **Krishna** ([@krishna2707](https://github.com/krishna2707)) ([#614](https://github.com/TheVicky1/Pact_OS/pull/614)) — *Implemented media box-fit aspect ratio calculator in `src/lib/ui/box-fit.ts`*
 - **Aaqib Hafeez Khan** ([@Aaqibhafeezkhan](https://github.com/Aaqibhafeezkhan)) ([#613](https://github.com/TheVicky1/Pact_OS/pull/613)) — *Added live region announcement for project accent color swatches and selection states*
-- **@epangar** ([@epangar](https://github.com/epangar)) ([#901](https://github.com/TheVicky1/Pact_OS/pull/901)) — *Added `aria-controls` and matching IDs to navigation menu triggers in `AppHeader` and `UserProfileDropdown`*
+- **@epangar** ([@epangar](https://github.com/epangar)) ([#901](https://github.com/TheVicky1/Pact_OS/pull/901), [#928](https://github.com/TheVicky1/Pact_OS/pull/928)) — *Added `aria-controls` and matching IDs to navigation menu triggers and implemented GitHub-style Markdown TOC extractor in `src/lib/ui/markdown-toc.ts`*
 
 ### 🧪 Testing & Quality Assurance
 - **Ravi Modiya** ([@ravimodiya](https://github.com/ravimodiya)) ([#622](https://github.com/TheVicky1/Pact_OS/pull/622), [#623](https://github.com/TheVicky1/Pact_OS/pull/623), [#654](https://github.com/TheVicky1/Pact_OS/pull/654)) — *Added edge-case unit test suites for fractional timestamp precision, low battery threshold levels, and currency money formatting*
@@ -120,6 +122,7 @@ As community pull requests are accepted and merged into PACT, contributors are p
 - **Vikas Mallikarjuna** ([@vikas-mallikarjuna](https://github.com/vikas-mallikarjuna)) ([#79](https://github.com/TheVicky1/Pact_OS/pull/79)) — *Added detailed JSDoc documentation for timezone helper functions*
 - **CodedStars-hub** ([@CodedStars-hub](https://github.com/CodedStars-hub)) ([#847](https://github.com/TheVicky1/Pact_OS/pull/847)) — *Documented Command Center command registry and search ranking*
 - **@fskalkan** ([@fskalkan](https://github.com/fskalkan)) ([#44](https://github.com/TheVicky1/Pact_OS/pull/44)) — *Clarified focus timer ambient sound generation and Web Audio API details in documentation*
+- **@sSenkuuu** ([@sSenkuuu](https://github.com/sSenkuuu)) ([#926](https://github.com/TheVicky1/Pact_OS/pull/926)) — *Documented JSON and ZIP data portability backup format and restore validation in `docs/DATA_PORTABILITY.md`*
 
 ---
 
