@@ -18,7 +18,7 @@ The badge and avatar gallery below fetch live data automatically from GitHub whe
 
 <div align="center">
 
-[![Contributors Count](https://img.shields.io/github/contributors/TheVicky1/Pact_OS?style=for-the-badge&color=d4af37)](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
+[![Contributors Count](https://img.shields.io/badge/Contributors-90%2B-d4af37?style=for-the-badge)](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
 
 [![PACT Contributors](https://contrib.rocks/image?repo=TheVicky1/Pact_OS&max=100)](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
 
@@ -28,7 +28,7 @@ The badge and avatar gallery below fetch live data automatically from GitHub whe
 
 ---
 
-## 🌟 Community Contributors (83 Listed · 89+ Contributors)
+## 🌟 Community Contributors (83 Listed · 90+ Contributors)
 
 As community pull requests are accepted and merged into PACT, contributors are permanently honored here in our Hall of Fame:
 

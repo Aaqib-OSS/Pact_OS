@@ -366,11 +366,11 @@ PACT is built with care by an open-source community dedicated to personal master
 
 <div align="center">
 
-[![Contributors Count](https://img.shields.io/github/contributors/TheVicky1/Pact_OS?style=for-the-badge&color=d4af37)](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
+[![Contributors Count](https://img.shields.io/badge/Contributors-90%2B-d4af37?style=for-the-badge)](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
 
 [![PACT Contributors](https://contrib.rocks/image?repo=TheVicky1/Pact_OS&max=100)](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
 
-*A huge thank you to all 89+ developers who have contributed to PACT OS!*
+*A huge thank you to all 90+ developers who have contributed to PACT OS!*
 
 👉 [**View all contributors on GitHub**](https://github.com/TheVicky1/Pact_OS/graphs/contributors) • [**Contributors Hall of Fame**](CONTRIBUTORS.md)
 
