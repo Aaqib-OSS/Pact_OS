@@ -20,7 +20,7 @@ The badge and avatar gallery below fetch live data automatically from GitHub whe
 
 [![Contributors Count](https://img.shields.io/github/contributors/TheVicky1/Pact_OS?style=for-the-badge&color=d4af37)](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
 
-[![PACT Contributors](https://contrib.rocks/image?repo=TheVicky1/Pact_OS)](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
+[![PACT Contributors](https://contrib.rocks/image?repo=TheVicky1/Pact_OS&max=100)](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
 
 👉 [**View full interactive contributor graph on GitHub**](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
 
@@ -28,7 +28,7 @@ The badge and avatar gallery below fetch live data automatically from GitHub whe
 
 ---
 
-## 🌟 Community Contributors (82 Listed · 89+ Contributors)
+## 🌟 Community Contributors (83 Listed · 89+ Contributors)
 
 As community pull requests are accepted and merged into PACT, contributors are permanently honored here in our Hall of Fame:
 
@@ -58,7 +58,7 @@ As community pull requests are accepted and merged into PACT, contributors are p
 - **Sahil Thakur** ([@sahilthakurr24](https://github.com/sahilthakurr24)) ([#602](https://github.com/TheVicky1/Pact_OS/pull/602)) — *Implemented verification PIN generator with Luhn check digit algorithm in `src/lib/accountability/pin-verifier.ts`*
 - **Gaurav Patil** ([@GauravPatil2515](https://github.com/GauravPatil2515)) ([#590](https://github.com/TheVicky1/Pact_OS/pull/590)) — *Implemented color hex alpha transparency utility in `src/lib/ui/hex-opacity.ts`*
 - **Ayaan Qazi** ([@ayaan-qazi](https://github.com/ayaan-qazi)) ([#576](https://github.com/TheVicky1/Pact_OS/pull/576)) — *Implemented deterministic category tag color palette generator in `src/lib/focus/tag-palette.ts`*
-- **Jay** ([@jay23606](https://github.com/jay23606)) ([#781](https://github.com/TheVicky1/Pact_OS/pull/781), [#785](https://github.com/TheVicky1/Pact_OS/pull/785), [#814](https://github.com/TheVicky1/Pact_OS/pull/814), [#816](https://github.com/TheVicky1/Pact_OS/pull/816), [#848](https://github.com/TheVicky1/Pact_OS/pull/848)) — *Implemented safe Content-Disposition header builder, compact stopwatch time formatter, progressive commitment bond slashing curves, Eisenhower quadrant classifier, and Modal reduced-motion support*
+- **Jay** ([@jay23606](https://github.com/jay23606)) ([#781](https://github.com/TheVicky1/Pact_OS/pull/781), [#785](https://github.com/TheVicky1/Pact_OS/pull/785), [#814](https://github.com/TheVicky1/Pact_OS/pull/814), [#816](https://github.com/TheVicky1/Pact_OS/pull/816), [#848](https://github.com/TheVicky1/Pact_OS/pull/848), [#927](https://github.com/TheVicky1/Pact_OS/pull/927)) — *Implemented safe Content-Disposition header builder, compact stopwatch time formatter, progressive commitment bond slashing curves, Eisenhower quadrant classifier, Modal reduced-motion support, and notifications architecture docs*
 - **Karthik Varma Ganaraju** ([@KarthikVarma19](https://github.com/KarthikVarma19)) ([#795](https://github.com/TheVicky1/Pact_OS/pull/795)) — *Implemented post-exercise Heart Rate Recovery (HRR) vagal reactivation index and clinical readiness scorer*
 - **Kavya Shah** ([@shahkavya23](https://github.com/shahkavya23)) ([#817](https://github.com/TheVicky1/Pact_OS/pull/817)) — *Implemented Hick-Hyman Law decision latency and choice overload clutter scorer*
 - **Kaustubh Barve** ([@KaustubhBarve](https://github.com/KaustubhBarve)) ([#791](https://github.com/TheVicky1/Pact_OS/pull/791)) — *Implemented debt snowball vs. avalanche payoff simulator in finance module*
@@ -89,6 +89,7 @@ As community pull requests are accepted and merged into PACT, contributors are p
 - **@zaytrillinaudio** ([@zaytrillinaudio](https://github.com/zaytrillinaudio)) ([#886](https://github.com/TheVicky1/Pact_OS/pull/886)) — *Implemented EBU R128 / ITU-R BS.1770 loudness gain normalizer in `src/lib/audio/lufs-loudness.ts`*
 - **Flávio Martil** ([@flaviomartil](https://github.com/flaviomartil)) ([#917](https://github.com/TheVicky1/Pact_OS/pull/917), [#918](https://github.com/TheVicky1/Pact_OS/pull/918), [#919](https://github.com/TheVicky1/Pact_OS/pull/919)) — *Implemented deterministic token bucket rate limiter, Markdown frontmatter YAML parser & serializer, and Crockford Base32 ULID generator*
 - **Ayush Kumar** ([@kumarayush08740-rgb](https://github.com/kumarayush08740-rgb)) ([#933](https://github.com/TheVicky1/Pact_OS/pull/933)) — *Implemented streak freeze token accrual and redemption bank in `src/lib/discipline/streaks-freeze-bank.ts`*
+- **Jeremy** ([@jeremyjpj0916](https://github.com/jeremyjpj0916)) ([#945](https://github.com/TheVicky1/Pact_OS/pull/945)) — *Implemented weighted moving average (WMA) and linear trend slope evaluator in `src/lib/analytics/weighted-moving-avg.ts`*
 - **@lb1192176991-lab** ([@lb1192176991-lab](https://github.com/lb1192176991-lab)) ([#895](https://github.com/TheVicky1/Pact_OS/pull/895)) — *Implemented pure Okapi BM25 relevance ranker in `src/lib/search/bm25-ranker.ts`*
 
 ### ♿ Accessibility (a11y) & UI Ergonomics
