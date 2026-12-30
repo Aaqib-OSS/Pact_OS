@@ -20,7 +20,7 @@ The badge and avatar gallery below fetch live data automatically from GitHub whe
 
 [![Contributors Count](https://img.shields.io/badge/Contributors-90%2B-d4af37?style=for-the-badge)](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
 
-[![PACT Contributors](https://contrib.rocks/image?repo=TheVicky1/Pact_OS&max=100)](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
+[![PACT Contributors](https://contrib.rocks/image?repo=TheVicky1/Pact_OS&max=101)](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
 
 👉 [**View full interactive contributor graph on GitHub**](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
 
@@ -28,7 +28,7 @@ The badge and avatar gallery below fetch live data automatically from GitHub whe
 
 ---
 
-## 🌟 Community Contributors (83 Listed · 90+ Contributors)
+## 🌟 Community Contributors (84 Listed · 90+ Contributors)
 
 As community pull requests are accepted and merged into PACT, contributors are permanently honored here in our Hall of Fame:
 
@@ -90,6 +90,7 @@ As community pull requests are accepted and merged into PACT, contributors are p
 - **Flávio Martil** ([@flaviomartil](https://github.com/flaviomartil)) ([#917](https://github.com/TheVicky1/Pact_OS/pull/917), [#918](https://github.com/TheVicky1/Pact_OS/pull/918), [#919](https://github.com/TheVicky1/Pact_OS/pull/919)) — *Implemented deterministic token bucket rate limiter, Markdown frontmatter YAML parser & serializer, and Crockford Base32 ULID generator*
 - **Ayush Kumar** ([@kumarayush08740-rgb](https://github.com/kumarayush08740-rgb)) ([#933](https://github.com/TheVicky1/Pact_OS/pull/933)) — *Implemented streak freeze token accrual and redemption bank in `src/lib/discipline/streaks-freeze-bank.ts`*
 - **Jeremy** ([@jeremyjpj0916](https://github.com/jeremyjpj0916)) ([#945](https://github.com/TheVicky1/Pact_OS/pull/945)) — *Implemented weighted moving average (WMA) and linear trend slope evaluator in `src/lib/analytics/weighted-moving-avg.ts`*
+- **Vanshika Chauhan** ([@VanshikaChauhan4](https://github.com/VanshikaChauhan4)) ([#951](https://github.com/TheVicky1/Pact_OS/pull/951)) — *Implemented generic Binary Min-Heap priority queue in `src/lib/data/min-heap.ts`*
 - **@lb1192176991-lab** ([@lb1192176991-lab](https://github.com/lb1192176991-lab)) ([#895](https://github.com/TheVicky1/Pact_OS/pull/895)) — *Implemented pure Okapi BM25 relevance ranker in `src/lib/search/bm25-ranker.ts`*
 
 ### ♿ Accessibility (a11y) & UI Ergonomics
